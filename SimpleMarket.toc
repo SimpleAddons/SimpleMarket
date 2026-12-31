@@ -1,0 +1,13 @@
+## Interface: 16001
+## OptionalDeps: SimpleFlips
+## Title: SimpleMarket
+## Notes: Auction House scans, vendor deals, crafting, Sniper targets and flip tracking.
+## Author: SimpleAddons
+## Version: 0.1.0
+## SavedVariables: SimpleMarketRecipes
+## SavedVariablesPerCharacter: SimpleMarketDB
+Market.lua
+Scan.lua
+Recipes.lua
+Flips.lua
+SimpleMarket.lua
